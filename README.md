@@ -36,48 +36,9 @@ MCP servers can provide three main types of capabilities:
 
 - Python 3.10 or higher
 - MCP SDK 1.2.0 or higher
-- `uv` package manager
 
-## Getting Started
 
-### Installing uv Package Manager
 
-On MacOS/Linux:
-```bash
-curl -LsSf https://astral.sh/uv/install.sh | sh
-```
-
-Make sure to restart your terminal afterwards to ensure that the `uv` command gets picked up.
-
-### Project Setup
-
-1. Create and initialize the project:
-```bash
-# Create a new directory for our project
-uv init mcp-server
-cd mcp-server
-
-# Create virtual environment and activate it
-uv venv
-source .venv/bin/activate  # On Windows use: .venv\Scripts\activate
-
-# Install dependencies
-uv add "mcp[cli]" httpx
-```
-
-2. Create the server implementation file:
-```bash
-touch main.py
-```
-
-### Running the Server
-
-1. Start the MCP server:
-```bash
-uv run main.py
-```
-
-2. The server will start and be ready to accept connections
 
 ## Connecting to Claude Desktop
 
