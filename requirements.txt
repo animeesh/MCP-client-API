@@ -1,0 +1,7 @@
+openai
+beautifulsoup4
+fastapi
+pydantic
+dotenv
+uvicorn
+mcp
